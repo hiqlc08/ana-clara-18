@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ana Clara • 18 anos</title>
+
+<style>
+:root{
+  --rosa1:#ffe4ef;
+  --rosa2:#ffd1e6;
+  --card:#ffffffea;
+  --borda:#ff9fc4;
+  --texto:#4a1f33;
+  --muted:#7a4a5e;
+  --accent:#ff5fa2;
+  --radius:22px;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family: "Segoe UI", system-ui, Arial;
+  background: linear-gradient(160deg,var(--rosa1),var(--rosa2));
+  color:var(--texto);
+}
+
+.wrap{
+  max-width:1000px;
+  margin:auto;
+  padding:20px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:0 20px 50px rgba(255,95,162,.25);
+  overflow:hidden;
+}
+
+.hero{
+  text-align:center;
+  padding:40px 20px 30px;
+}
+
+.hero h1{
+  font-size:42px;
+  margin:0;
+}
+
+.hero h1 span{
+  color:var(--accent);
+}
+
+.hero p{
+  max-width:650px;
+  margin:14px auto 0;
+  color:var(--muted);
+  line-height:1.7;
+}
+
+.section{
+  padding:20px;
+}
+
+.section h2{
+  margin:0 0 8px;
+}
+
+.hint{
+  color:var(--muted);
+  font-size:14px;
+  margin:0 0 18px;
+}
+
+/* BLOCO FOTO + TEXTO */
+.memories{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.memory{
+  display:grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap:16px;
+  background:#fff;
+  border-radius:18px;
+  border:1px solid #ffc1da;
+  padding:14px;
+}
+
+@media(max-width:760px){
+  .memory{ grid-template-columns:1fr; }
+}
+
+.memory img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:14px;
+  aspect-ratio:4/5;
+  border:2px solid #ffd6e7;
+}
+
+.memory .text{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.memory .who{
+  font-weight:800;
+  color:#c83f7a;
+  margin-bottom:8px;
+  font-size:16px;
+}
+
+.memory .txt{
+  line-height:1.75;
+  color:#5b2a40;
+  white-space:pre-wrap;
+}
+
+.footer{
+  text-align:center;
+  padding:20px;
+  font-size:12px;
+  color:var(--muted);
+}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+  <div class="card">
+
+    <div class="hero">
+      <h1>Feliz 18 anos, <span>Ana Clara</span> 💗</h1>
+      <p>
+        Cada foto guarda um momento, cada palavra carrega amor.
+        Essa página é uma homenagem feita por quem te ama.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>💌 Momentos & Dedicatórias</h2>
+      <p class="hint">Foto do lado, dedicatória correspondente — feita com carinho.</p>
+
+      <div class="memories">
+
+        <div class="memory">
+          <img src="foto1.png" alt="Foto 1">
+          <div class="text">
+            <div class="who">Mamãe</div>
+            <div class="txt">Feliz Aniversário, Filha!
+Hoje é um dia muito especial, pois você completa 18 anos! É incrível como o tempo voa e como você cresceu tão rápido!
+Quero dizer que estou incrivelmente orgulhosa de você e de tudo o que você conquistou até agora. Você é uma pessoa incrível, inteligente, talentosa e cheia de vida!
+Hoje, você se torna oficialmente uma adulta, e isso é algo para celebrar! Lembre-se de que sempre estarei aqui para você, para apoiá-la, para aconselhá-la e para celebrar todas as suas conquistas.
+Você merece todo o amor, felicidade e sucesso do mundo, e eu sei que você vai alcançar tudo o que deseja.
+Feliz aniversário, filha! Te amo mais do que palavras podem expressar!
+Assinado: Mamãe</div>
+          </div>
+        </div>
+
+        <div class="memory">
+          <img src="foto2.png" alt="Foto 2">
+          <div class="text">
+            <div class="who">Hique</div>
+            <div class="txt">Ana Clara quem diria que a vida ia dar tantas voltas até colocar a gente de novo no mesmo caminho. Te conheci em 2023 e, mesmo depois de tudo, até daqueles 8 meses sem a gente se falar, o sentimento nunca sumiu. Parece que era só questão de tempo pra gente se reencontrar do jeito certo.
+Hoje você faz 18 anos, e eu só consigo agradecer por ter você comigo. Em 1 ano de namoro a gente já viveu tanta coisa, fez viagens, criou memórias que eu vou levar pra sempre, e ainda tem muito mais pela frente. Eu penso muito no nosso futuro, nos planos, nos sonhos… penso em um dia a gente casando, construindo nossa vida juntos e rindo de tudo que já passamos.
+Você é minha melhor escolha, minha paz, minha saudade quando não tá perto e meu sorriso quando tá. Que essa nova fase da sua vida venha cheia de felicidade, conquistas e que eu esteja ao seu lado em cada momento.
+Eu te amo mais que tudo minha pão de queijo gostosa</div>
+          </div>
+        </div>
+
+        <div class="memory">
+          <img src="foto3.png" alt="Foto 3">
+          <div class="text">
+            <div class="who">Padilha</div>
+            <div class="txt">Já são 6 anos de amizade, desde 2019, sou muito grata por ter você na minha vida, obrigada por todos os momentos que passamos juntas, todas as risadas e todas as conversas. Nossa amizade já passou por muitas coisas e ainda se mantém forte, porque o amor que sentimos uma pela outra é real, verdadeiro. Que eu e você dure eternamente, você é muito importante para mim e é a irmã que a vida me deu, palavras não descrevem o que sinto por você, você é minha família.
+Eu te amo</div>
+          </div>
+        </div>
+
+        <div class="memory">
+          <img src="foto4.png" alt="Foto 4">
+          <div class="text">
+            <div class="who">Mar</div>
+            <div class="txt">Ana, eu te amo muito muito mesmo. Fico feliz de ter passado minha infância inteira com você, acho engraçado que a gente viu todas as fases um do outro e mesmo assim a gente continua rindo das mesmas piadas e se amando da mesma forma. Acho muito grande o que a gente tem, não trocaria um segundo com você por nada, porque você dá alegria em tudo e da vontade de ser feliz tal como você é. Então sempre que se sentir triste, lembra que sempre me tem como amigo, para tudo. A gente é para vida toda, lindinha.</div>
+          </div>
+        </div>
+
+        <div class="memory">
+          <img src="foto5.png" alt="Foto 5">
+          <div class="text">
+            <div class="who">Juju</div>
+            <div class="txt">Palavras são muito poucas para descrever o quanto eu gosto de você. Meu Deus, Ana, já são mais de 10 anos de amizade, e ainda assim eu mal consigo acreditar que vou te ver completar 18 anos.
+Sou imensamente grata por estar ao seu lado por tanto tempo, pelas risadas, pelos momentos, por tudo. Crescer e evoluir com você tem sido maravilhoso. Você é uma parte essencial de mim.
+Que você seja muito feliz, e que eu possa estar presente em todas as fases da sua vida.
+Eu te amo, com amor Juju.</div>
+          </div>
+        </div>
+
+        <div class="memory">
+          <img src="foto6.png" alt="Foto 6">
+          <div class="text">
+            <div class="who">Ruany</div>
+            <div class="txt">Oiii mi, chegou o seu grande dia o tão esperado 18tou, espero que vc conquiste tudo que sonha q deseja, saiba que eu vou sempre estar aqui do seu lado pra te aplaudir de pé, mesmo a gente não se flnd sempre, nunca imaginei que ir naquela aniversário me faria conhecer uma pessoa tão especial e incrível, que compartilhou muitos momentos tanto bons quanto ruins, mas eu só vim aqui agradecer por tudo e te lembrar de nunca deixar de ser quem vc é, e nunca escutar ninguém pq vc sabe oq vc faz  e oq deve fzr, e sei que vc vai ter um futuro brilhante, e eu vou estar lá pra te ver brilhar, chorar e aplaudir.
+Te amoo mttt</div>
+          </div>
+        </div>
+
+        <div class="memory">
+          <img src="foto7.png" alt="Foto 7">
+          <div class="text">
+            <div class="who">Carol</div>
+            <div class="txt">Querida prima,
+Hoje é um dia muito especial: você está completando 18 anos! Parece que o tempo passou rápido demais, e de repente você está aqui, oficialmente entrando em uma nova fase da vida, cheia de descobertas, responsabilidades e, principalmente, liberdade para construir seu próprio caminho.
+Quero que você saiba como é incrível ver a pessoa que você está se tornando. Você sempre teve um brilho próprio, uma força que às vezes nem percebe, e uma capacidade de fazer tudo ao seu redor ficar mais leve e divertido. Tenho muito orgulho de você — das suas conquistas, da sua coragem e do seu jeito único de enfrentar a vida.
+Espero que seus 18 anos venham acompanhados de coisas boas: novas oportunidades, boas amizades, aprendizados importantes e momentos que você nunca vai esquecer. Que você continue crescendo, sonhando alto e acreditando que merece tudo de melhor.
+Estarei sempre torcendo por você, caminhando ao seu lado e celebrando cada vitória sua. Que este novo ciclo seja especial do começo ao fim.
+Feliz aniversário, prima!
+Que Deus abençoe seu caminho hoje e sempre.
+Com muito carinho</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer">
+      Feito com carinho • <span id="ano"></span> • Acesso por QR Code 💗
+    </div>
+
+  </div>
+</div>
+
+<script>
+document.getElementById("ano").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
